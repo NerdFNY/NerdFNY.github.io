@@ -12,6 +12,7 @@ title: Hobbies
   <section class="memory-section memory-section-zju">
     <div class="memory-heading"><span>01</span><div><p class="memory-kicker">ZJU &amp; HANGZHOU</p><h2>1997 年过去了，我很怀念它</h2></div></div>
     {% assign zju_images = site.static_files | where_exp: "file", "file.path contains '/images/gallery/zju/'" | where_exp: "file", "file.path != '/images/gallery/zju/qingshan-04.jpg'" | where_exp: "file", "file.path != '/images/gallery/zju/manjuelong-06.jpg'" | where_exp: "file", "file.path != '/images/gallery/zju/wuyue-05.jpg'" | where_exp: "file", "file.path != '/images/gallery/zju/wuyue-06.jpg'" | where_exp: "file", "file.path != '/images/gallery/zju/qingshan-03.jpg'" | sort: "path" %}
+    {% assign zju_images = zju_images | where_exp: "file", "file.path != '/images/gallery/zju/taiziwan-01.jpg'" %}
     <div class="photo-gallery photo-gallery-zju" tabindex="0" aria-label="Zhejiang University and Hangzhou photo reel"><div class="photo-track">
       {% for pass in (1..2) %}{% for image in zju_images %}<figure><img src="{{ image.path }}" alt="Zhejiang University and Hangzhou" loading="lazy" decoding="async"><figcaption>ZJU &amp; Hangzhou</figcaption></figure>{% endfor %}{% endfor %}
     </div></div>
