@@ -179,21 +179,6 @@ body.page .news-section .news-item time{font-size:.64rem;}
 body.page .news-section .news-item p{font-size:.84rem;line-height:1.35;}
 @media only screen and (max-width:700px){body.page .navigation-wrapper{width:100%!important;box-sizing:border-box!important;}body.page .section-kicker{font-size:.95rem;}body.page .news-section{margin-top:2.75rem;}body.page .news-section .section-heading{margin-bottom:1.15rem;}body.page .news-section .section-kicker{font-size:.95rem;}body.page .news-section .news-item{grid-template-columns:88px minmax(0,1fr);gap:.7rem;padding:.58rem .8rem;}}
 
-/* Visitor origins panel on the home page. */
-body.page .visitor-section{padding:2.4rem 0 2.9rem;border-bottom:1px solid #dbe2ea;}
-body.page .visitor-map{position:relative;width:52%;height:150px;margin:0 auto;padding:.4rem;border:1px solid #dbe2ea;border-radius:6px;background:#fff;overflow:hidden;}
-body.page .visitor-map #clustrmaps{display:block;width:100%;min-height:220px;}
-body.page .visitor-map-fallback{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;background:#f8fafc;}
-body.page .visitor-dot{position:absolute;z-index:2;width:7px;height:7px;border:2px solid #fff;border-radius:50%;background:#1d79a8;box-shadow:0 0 0 2px rgba(29,121,168,.18),0 0 8px rgba(29,121,168,.75);}
-body.page .visitor-dot-us{left:27%;top:42%;}.visitor-dot-eu{left:49%;top:34%;}.visitor-dot-sg{left:75%;top:63%;}.visitor-dot-cn{left:72%;top:43%;}
-body.page .visitor-map-note{position:absolute;right:.55rem;bottom:.45rem;z-index:2;padding:.2rem .35rem;background:rgba(255,255,255,.86);color:#718096;font-size:.48rem;font-weight:700;letter-spacing:.08em;}
-body.page .visitor-map-loading{position:absolute;inset:1rem;display:flex;align-items:center;justify-content:center;gap:.75rem;border:1px dashed #dbe2ea;background:linear-gradient(135deg,#fbfcfd,#f2f6f9);color:#718096;font-size:.7rem;font-weight:700;letter-spacing:.14em;pointer-events:none;}
-body.page .visitor-map-loading i{display:block;width:8px;height:8px;border:1px solid #8fb2c8;border-top-color:transparent;border-radius:50%;animation:visitor-map-spin .9s linear infinite;}
-body.page .visitor-map:has(iframe,.clustrmaps-map,.clustrmaps-embed) .visitor-map-loading{display:none;}
-body.page .visitor-map:has(iframe,.clustrmaps-map,.clustrmaps-embed) .visitor-map-fallback{display:none;}
-@keyframes visitor-map-spin{to{transform:rotate(360deg);}}
-@media only screen and (max-width:700px){body.page .visitor-section{padding:2rem 0 2.5rem;}body.page .visitor-map{height:165px;padding:.4rem;}body.page .visitor-map #clustrmaps{min-height:150px;}body.page .visitor-map-fallback{height:100%;}}
-
 /* Photography page. */
 body.page .hobbies-page{max-width:1080px;margin:0 auto;padding:2.3rem 0 1rem;color:#344054;}
 body.page .hobbies-hero{padding:0 0 2.5rem;border-bottom:1px solid #dbe2ea;}.hobbies-eyebrow{margin:0;color:#172b4d;font-size:clamp(1.05rem,1.65vw,1.35rem);font-weight:700;letter-spacing:.18em;line-height:1.1;}.hobbies-hero h1{max-width:720px;margin:0;color:#172b4d;font-size:clamp(2.3rem,4vw,3.6rem);line-height:1.08;letter-spacing:-.04em;}.hobbies-intro{margin:.95rem 0 0;color:#667085;font-size:1rem;}
@@ -217,13 +202,13 @@ body.page .photo-gallery:hover .photo-track,body.page .photo-gallery:focus-withi
 body.page .photo-gallery:focus-visible{outline:2px solid #8fb2c8;outline-offset:4px;}
 @keyframes photo-reel-left{from{transform:translate3d(0,0,0);}to{transform:translate3d(-50%,0,0);}}
 @media (prefers-reduced-motion:reduce){body.page .photo-track{animation:none!important;transform:none!important;}}
-@media only screen and (max-width:700px){body.page .hobbies-page{padding:1.4rem 0 0;}body.page .hobbies-hero{padding-bottom:1.8rem;}body.page .hobbies-hero h1{font-size:2.35rem;}.memory-section{padding:2.7rem 0 3rem!important;}.memory-heading{grid-template-columns:45px minmax(0,1fr);gap:.7rem;margin-bottom:1.2rem;}.memory-heading>span{font-size:2.05rem;}.memory-kicker{font-size:.84rem;}.memory-heading h2{font-size:1.1rem;}.photo-gallery{min-height:196px;padding:.7rem 0;border-radius:5px;}.photo-track{height:178px;gap:.55rem!important;padding:0 .55rem!important;}.photo-gallery figure{flex-basis:76vw!important;height:100%!important;}.photo-gallery figcaption{opacity:1;transform:none;font-size:.58rem;}.photo-gallery::before,.photo-gallery::after{width:38px;}body.page .visitor-map{width:88%;height:165px;}}
-@media only screen and (max-width:700px){body.page .hobbies-page{padding:1.4rem 0 0;}body.page .hobbies-hero{padding-bottom:1.8rem;}body.page .hobbies-hero h1{font-size:2.35rem;}.memory-section{padding:2.7rem 0 3rem!important;}.memory-heading{grid-template-columns:45px minmax(0,1fr);gap:.7rem;margin-bottom:1.2rem;}.memory-heading>span{font-size:2.05rem;}.memory-kicker{font-size:.84rem;}.memory-heading h2{font-size:1.1rem;}.photo-gallery{min-height:196px;padding:.7rem 0;border-radius:5px;}.photo-track{gap:.55rem!important;padding:0 .55rem!important;}.photo-gallery figure{flex-basis:76vw!important;height:178px!important;}.photo-gallery figcaption{opacity:1;transform:none;font-size:.58rem;}.photo-gallery::before,.photo-gallery::after{width:38px;}body.page .visitor-map{width:88%;height:165px;}}
+@media only screen and (max-width:700px){body.page .hobbies-page{padding:1.4rem 0 0;}body.page .hobbies-hero{padding-bottom:1.8rem;}body.page .hobbies-hero h1{font-size:2.35rem;}.memory-section{padding:2.7rem 0 3rem!important;}.memory-heading{grid-template-columns:45px minmax(0,1fr);gap:.7rem;margin-bottom:1.2rem;}.memory-heading>span{font-size:2.05rem;}.memory-kicker{font-size:.84rem;}.memory-heading h2{font-size:1.1rem;}.photo-gallery{min-height:196px;padding:.7rem 0;border-radius:5px;}.photo-track{height:178px;gap:.55rem!important;padding:0 .55rem!important;}.photo-gallery figure{flex-basis:76vw!important;height:100%!important;}.photo-gallery figcaption{opacity:1;transform:none;font-size:.58rem;}.photo-gallery::before,.photo-gallery::after{width:38px;}}
+@media only screen and (max-width:700px){body.page .hobbies-page{padding:1.4rem 0 0;}body.page .hobbies-hero{padding-bottom:1.8rem;}body.page .hobbies-hero h1{font-size:2.35rem;}.memory-section{padding:2.7rem 0 3rem!important;}.memory-heading{grid-template-columns:45px minmax(0,1fr);gap:.7rem;margin-bottom:1.2rem;}.memory-heading>span{font-size:2.05rem;}.memory-kicker{font-size:.84rem;}.memory-heading h2{font-size:1.1rem;}.photo-gallery{min-height:196px;padding:.7rem 0;border-radius:5px;}.photo-track{gap:.55rem!important;padding:0 .55rem!important;}.photo-gallery figure{flex-basis:76vw!important;height:178px!important;}.photo-gallery figcaption{opacity:1;transform:none;font-size:.58rem;}.photo-gallery::before,.photo-gallery::after{width:38px;}}
 /* Final photography hierarchy: English location labels lead, Chinese memories stay quieter. */
 body.page .memory-kicker{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:1.28rem!important;font-weight:700;letter-spacing:.13em;}
 body.page .memory-heading h2{font-family:"STKaiti","KaiTi","FZKai-Z03","DFKai-SB",cursive;font-size:1.05rem!important;font-weight:400;letter-spacing:.02em;}
 body.page .memory-section-tao .memory-kicker{font-size:1.28rem!important;}
-@media only screen and (max-width:700px){body.page .memory-kicker{font-size:1rem!important;}body.page .memory-heading h2{font-size:.92rem!important;}.visitor-map-note{right:.55rem!important;bottom:.55rem!important;font-size:.5rem!important;}}
+@media only screen and (max-width:700px){body.page .memory-kicker{font-size:1rem!important;}body.page .memory-heading h2{font-size:.92rem!important;}}
 
 /* Publications page: a compact, Scholar-aware research record. */
 body.page .publications-page{max-width:1080px;margin:0 auto;padding:2.3rem 0 1rem;color:#344054;}
@@ -411,13 +396,11 @@ body.page .publication-number{display:flex;align-items:flex-start;justify-conten
   powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a>,
   based on the <a href="https://mademistakes.com/" rel="nofollow">Minimal Mistakes</a> theme.
   Source code for this website can be found <a href="https://github.com/GuangLun2000/GuangLun2000.github.io" rel="nofollow">here</a>.
-
-  <!-- <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=tGZ_4852x6Mm-PPomoo98e4y_CI8D9TmioGTO03Daik"></script> -->
-  
 </h6>
 
 
 <!-- Lastly modified by Hanlin CAI in 2023/03/16 -->
+
   </footer>
 </div><!-- /.footer-wrap -->
 

@@ -27,11 +27,3 @@ layout: page
 <section class="research-section"><div class="section-heading"><p class="section-kicker">02 / RESEARCH</p></div><p class="research-statement">My research focuses on how intelligent agents can perceive, understand, and act in complex physical and visual worlds—from <strong>dexterous manipulation</strong> and <strong>autonomous driving</strong> to <strong>virtual try-on</strong>. I seek to build structured, transferable representations that connect object appearance, 3D spatial relations, human intent, and executable actions.</p></section>
 
 <section class="news-section"><div class="section-heading"><p class="section-kicker">03 / UPDATES</p></div><div class="news-list"><article class="news-item news-item-featured"><time>Aug 2026</time><p>One paper is accepted to <strong>TITS</strong>.</p></article><article class="news-item"><time>Sep 2025</time><p>Joined MMLab at CUHK as a postdoctoral fellow.</p></article><article class="news-item"><time>Aug 2024</time><p>Joined S-Lab as a research fellow.</p></article><article class="news-item"><time>Jun 2024</time><p>Received my PhD degree from Zhejiang University.</p></article></div></section>
-
-<section class="visitor-section" aria-label="Visitor map">
-  <div class="visitor-map" role="img" aria-label="Classic visitor origins map">
-    <img class="visitor-map-fallback" src="/images/world-map.svg" alt="Visitor origins map">
-    {% unless jekyll.environment == 'production' %}<span class="visitor-dot visitor-dot-us" aria-label="Example visitor point: United States" title="Example point · United States"></span><span class="visitor-dot visitor-dot-eu" aria-label="Example visitor point: Europe" title="Example point · Europe"></span><span class="visitor-dot visitor-dot-sg" aria-label="Example visitor point: Singapore" title="Example point · Singapore"></span><span class="visitor-dot visitor-dot-cn" aria-label="Example visitor point: China" title="Example point · China"></span><span class="visitor-map-note">EXAMPLE VISITOR POINTS</span>{% endunless %}
-    <script type="text/javascript" id="clustrmaps" src="https://clustrmaps.com/map_v2.js?d=tGZ_4852x6Mm-PPomoo98e4y_CI8D9TmioGTO03Daik"></script>
-  </div>
-</section>
